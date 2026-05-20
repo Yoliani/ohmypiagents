@@ -1,0 +1,19 @@
+{
+  "name": "ohmypiagents",
+  "version": "0.1.0",
+  "description": "Oh My Pi Agents — an agent harness extension for pi, inspired by oh-my-openagent",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "^0.74.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  },
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  }
+}

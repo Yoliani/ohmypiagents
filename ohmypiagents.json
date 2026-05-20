@@ -1,0 +1,64 @@
+{
+  "version": "1.0.0",
+  "agents": {
+    "sisyphus": {
+      "label": "Sisyphus",
+      "icon": "🔨",
+      "model": "auto",
+      "temperature": 0.7,
+      "enabled": true,
+      "permissions": ["delegate_task", "create_plan", "analyze_code", "search_docs"]
+    },
+    "prometheus": {
+      "label": "Prometheus",
+      "icon": "🔮",
+      "model": "auto",
+      "temperature": 0.5,
+      "enabled": true,
+      "permissions": ["create_plan", "search_docs"]
+    },
+    "oracle": {
+      "label": "Oracle",
+      "icon": "👁️",
+      "model": "auto",
+      "temperature": 0.3,
+      "enabled": true,
+      "permissions": ["analyze_code", "search_docs"]
+    },
+    "librarian": {
+      "label": "Librarian",
+      "icon": "📚",
+      "model": "auto",
+      "temperature": 0.2,
+      "enabled": true,
+      "permissions": ["search_docs"]
+    },
+    "hephaestus": {
+      "label": "Hephaestus",
+      "icon": "⚒️",
+      "model": "auto",
+      "temperature": 0.6,
+      "enabled": true,
+      "permissions": ["delegate_task", "analyze_code", "search_docs"]
+    },
+    "explore": {
+      "label": "Explore",
+      "icon": "🔍",
+      "model": "auto",
+      "temperature": 0.4,
+      "enabled": true,
+      "permissions": ["search_docs"]
+    }
+  },
+  "background": {
+    "maxConcurrent": 3,
+    "timeout": 300000,
+    "pollingIntervalMs": 2000,
+    "taskTTL": 1800000
+  },
+  "defaults": {
+    "orchestrator": "sisyphus",
+    "planner": "prometheus",
+    "debugger": "oracle"
+  }
+}
